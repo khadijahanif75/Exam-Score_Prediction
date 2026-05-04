@@ -1,21 +1,20 @@
-<<<<<<< HEAD
 # Exam-Score_Prediction
 ML Model Trained on a dataset of students behaviour
-=======
-Student Exam Score Prediction
+
+**Student Exam Score Prediction**
 
 This project predicts student exam scores using a Machine Learning model built in Python.
 The goal is to analyze student-related factors and estimate exam performance based on historical data.
 The project includes data analysis, model training, and a user-friendly web interface for predictions.
 
-**Project Overview**
+## Project Overview
 **Dataset:** Kaggle Student Performance Dataset
 **Machine Learning Model:** Linear Regression
 **EDA (Exploratory Data Analysis):** Performed using Python notebooks
 **Frontend Interface:** Built with Streamlit
 **Language Used:** Python
 
-**Project Structure**
+## Project Structure
 Exam-Score-Prediction/
 ├── student_habits_performance.csv        # Dataset from Kaggle
 ├── eda.ipynb                   # Exploratory Data Analysis
@@ -23,7 +22,7 @@ Exam-Score-Prediction/
 ├── app.py                      # Streamlit frontend application       
 └── README.md                   # Project documentation
 
-**Exploratory Data Analysis (EDA)**
+## Exploratory Data Analysis (EDA)
   The eda.ipynb file contains:
   Dataset overview and cleaning
   Handling missing values
@@ -32,10 +31,10 @@ Exam-Score-Prediction/
   Visualizations using Matplotlib & Seaborn
   Insights used for model building
 
-**Machine Learning Model**
+## Machine Learning Model
 **Algorithm Used:** Linear Regression
 
-**Streamlit Web App**
+## Streamlit Web App
 The frontend is built using Streamlit, allowing users to:
   Enter student-related inputs
   Get predicted exam scores instantly
@@ -44,9 +43,9 @@ The frontend is built using Streamlit, allowing users to:
 **To run the Streamlit app:**
   streamlit run app.py
 
-**Installation & Setup**
+## Installation & Setup
 1- Clone the repository
-git clone https://github.com/your-username/student-exam-prediction.git
+git clone https://github.com/khadijahanif75/Exam-Score_Prediction.git
 
 2- Navigate to the project folder
 cd Exam_Score_Prediction
@@ -66,4 +65,3 @@ streamlit run app.py
 
 **Author**
 Khadija Hanif
->>>>>>> aafb249 (Initial Commit)
